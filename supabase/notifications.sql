@@ -136,8 +136,6 @@ do $$ begin
     alter table public.orders add constraint orders_source_check check (source in ('guest','account'));
   end if;
 end $$;
-alter table public.notifications add column if not exists details jsonb not null default '{}'::jsonb;
-
 create table if not exists public.order_items (
   id uuid primary key default gen_random_uuid(),
   order_id uuid not null references public.orders(id) on delete cascade,
@@ -172,6 +170,7 @@ create table if not exists public.notifications (
   is_read boolean not null default false,
   created_at timestamptz not null default now()
 );
+alter table public.notifications add column if not exists details jsonb not null default '{}'::jsonb;
 
 create table if not exists public.notification_deliveries (
   id uuid primary key default gen_random_uuid(),
