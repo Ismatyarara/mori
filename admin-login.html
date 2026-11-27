@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F8F0E7">
+  <title>Login Admin — Mori Bites</title>
+  <link rel="stylesheet" href="admin-login.css">
+</head>
+<body>
+  <main class="admin-auth-page">
+    <a class="back-link" href="index.html">← Kembali ke Mori Bites</a>
+    <span class="corner corner-one" aria-hidden="true"></span>
+    <span class="corner corner-two" aria-hidden="true"></span>
+    <section class="admin-auth-card" aria-labelledby="loginTitle">
+      <a class="auth-logo" href="index.html" aria-label="Mori Bites beranda"><img src="assets/mori-logo.jpg" alt="Logo Mori Bites"></a>
+      <span class="auth-eyebrow">AREA KHUSUS ADMIN</span>
+      <h1 id="loginTitle">Selamat datang kembali.</h1>
+      <p class="auth-intro">Masuk untuk mengelola pesanan dan operasional Mori Bites.</p>
+      <div id="authMessage" class="auth-message" role="status" aria-live="polite" hidden></div>
+      <form id="adminLoginForm" novalidate>
+        <label class="field" for="adminEmail">Email admin</label>
+        <input id="adminEmail" name="email" type="email" autocomplete="username" required>
+        <label class="field" for="adminPassword">Password</label>
+        <div class="password-control">
+          <input id="adminPassword" name="password" type="password" autocomplete="current-password" required minlength="6" placeholder="Masukkan password">
+          <button id="togglePassword" type="button" aria-label="Tampilkan password">Tampilkan</button>
+        </div>
+        <div class="form-options">
+          <label class="remember"><input id="rememberAdmin" name="remember" type="checkbox" checked> <span>Ingat saya</span></label>
+          <button id="forgotPassword" type="button">Lupa password?</button>
+        </div>
+        <button id="loginSubmit" class="submit-button" type="submit">Masuk Dashboard</button>
+      </form>
+      <p class="security-note"><span aria-hidden="true">✦</span> Akses dashboard hanya untuk akun dengan role admin.</p>
+    </section>
+    <footer>Good Food. Good Mood.</footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="admin-login.js"></script>
+</body>
+</html>

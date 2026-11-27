@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#F8F0E7">
+  <base href="../"><title>Masuk — MORI BITES</title><link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="customer-auth-page">
+    <span class="auth-leaf auth-leaf-one" aria-hidden="true"></span><span class="auth-leaf auth-leaf-two" aria-hidden="true"></span>
+    <a class="customer-back" href="index.html">← Kembali ke beranda</a>
+    <section class="customer-auth-card">
+      <a class="customer-logo" href="index.html" aria-label="MORI BITES beranda"><img src="assets/mori-logo.jpg" alt="Logo MORI BITES"></a>
+      <span class="customer-eyebrow">SELAMAT DATANG</span>
+      <h1>Selamat Datang di<br><em>MORI BITES!</em></h1>
+      <p class="customer-tagline">Good Food. Good Mood.</p>
+      <p class="customer-copy">Masuk untuk melihat pesanan favoritmu, atau lanjut berbelanja tanpa akun.</p>
+      <div id="customerAuthMessage" role="status" aria-live="polite" hidden></div>
+      <button id="customerGoogleLogin" class="customer-google"><span class="google-g" aria-hidden="true">G</span><span>Masuk dengan Google</span><span aria-hidden="true">→</span></button>
+      <div class="customer-divider"><span>atau</span></div>
+      <a class="customer-guest" href="index.html#menu">Pesan Tanpa Login <span aria-hidden="true">↗</span></a>
+      <p class="customer-footnote">Checkout guest tetap aman. Kamu dapat mengecek pesanan dengan nomor pesanan.</p>
+    </section>
+    <footer>Disiapkan dengan hangat <span>·</span> MORI BITES</footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

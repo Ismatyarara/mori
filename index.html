@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F8F0E7"><title>Mori Bites — Good Food. Good Mood.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#home"><img src="assets/mori-logo.jpg" alt="Mori Bites — Good Food. Good Mood."></a><nav><a href="#home">Home</a><a href="#menu">Menu</a><a href="#promo">Promo</a><a href="#about">About</a></nav><div class="actions"><button class="icon-btn" id="searchBtn" aria-label="Cari menu" title="Cari menu">⌕</button><button class="icon-btn" id="historyBtn" aria-label="Riwayat pesanan" title="Riwayat pesanan">◷</button><button class="cart-btn" id="cartBtn">Keranjang <b id="cartCount">0</b></button><button class="login-btn" id="loginBtn">Masuk</button><button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button></div></header>
+  <main id="home">
+    <section class="hero reveal"><div class="hero-copy"><div class="eyebrow"><i></i> FRESH &amp; DELICIOUS</div><h1>MORI BITES</h1><h2>Good Food. Good Mood.</h2><p>Nikmati makanan dan minuman favoritmu dengan mudah, cepat, dan penuh rasa.</p><a class="primary-btn" href="#menu">Pesan sekarang <span>↗</span></a><div class="hero-note"><span>✳</span> Dibuat segar · Diantar hangat</div></div><div class="hero-art"><img class="hero-photo" src="assets/hero-food.jpg" alt="Burger Mori Bites dan kopi susu"><div class="sun"></div><div class="food-plate"><div class="burger"><div class="bun-top"><span>•• • •</span></div><div class="lettuce"></div><div class="cheese"></div><div class="patty"></div><div class="bun-bottom"></div></div><div class="drink"><div class="straw"></div><div class="drink-label">M<br><small>BITES</small></div></div></div><div class="art-caption">Pilihan favorit Mori <b>GOOD FOOD · GOOD MOOD</b></div></div></section>
+    <section class="menu-section reveal" id="menu"><div class="section-head"><div><div class="eyebrow">PILIHAN MORI</div><h2>Menu favorit<span>.</span></h2></div><div class="menu-actions"><button id="seeAllBtn" class="see-all">Lihat semua <span>→</span></button><div class="filters" id="categoryFilters"></div></div></div><div class="product-grid" id="products"></div></section>
+    <section class="promo reveal" id="promo"><div><span class="eyebrow">MORI SPECIAL</span><h2>Temukan mood favoritmu.</h2><p>Menu hangat dan minuman segar, dibuat untuk menemani harimu.</p></div><a href="#menu">Lihat pilihan <span>↗</span></a></section>
+    <section class="delivery" id="about"><div><span class="eyebrow">PESANANMU, CARA MORI</span><h2>Hangat sampai<br>ke rumah.</h2><p>Pilih menu, tentukan alamat, lalu kami urus sisanya. Ongkir dihitung sesuai jangkauan.</p></div><div class="steps"><div><b>01</b><strong>Pilih menu</strong><small>Tambah favoritmu ke keranjang</small></div><div><b>02</b><strong>Isi alamat</strong><small>Ongkir menyesuaikan jarak</small></div><div><b>03</b><strong>Tunggu Mori</strong><small>Pesanan diantar langsung</small></div></div></section>
+  </main>
+  <footer><a class="brand" href="#home"><img src="assets/mori-logo.jpg" alt="Mori Bites"></a><span>Good Food. Good Mood.</span><button id="adminBtn">Admin</button></footer>
+  <div class="overlay" id="overlay"><section class="drawer" id="drawer"></section></div>
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="app.js"></script>
+</body></html>
